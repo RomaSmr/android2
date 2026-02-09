@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Вход в систему"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#2D5BFF"
+        android:layout_marginBottom="40dp"/>
+
+    <EditText
+        android:id="@+id/etEmployeeNumber"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Табельный номер"
+        android:inputType="number"
+        android:maxLength="10"
+        android:padding="16dp"
+        android:background="@drawable/edittext_background"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/etPinCode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="PIN-код"
+        android:inputType="numberPassword"
+        android:maxLength="6"
+        android:padding="16dp"
+        android:background="@drawable/edittext_background"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="ВОЙТИ"
+        android:textSize="16sp"
+        android:backgroundTint="#2D5BFF"
+        android:textColor="#FFFFFF"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Используйте табельный номер и PIN-код"
+        android:textSize="14sp"
+        android:textColor="#6C757D"
+        android:layout_marginTop="24dp"/>
+
+</LinearLayout>
